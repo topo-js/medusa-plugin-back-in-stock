@@ -11,16 +11,17 @@ import {
 class RestockModuleService extends MedusaService({ RestockSubscription }) {
   protected readonly options_: Required<RestockModuleOptions>;
 
+  // Medusa passes (container, options); both go on to MedusaService.
   constructor(
-    container: Record<string, unknown>,
-    options?: RestockModuleOptions,
+    ...args: [Record<string, unknown>, RestockModuleOptions?, ...unknown[]]
   ) {
-    super(...arguments);
+    super(...args);
+    const [, options = {}] = args;
 
     this.options_ = {
-      template: options?.template || DEFAULT_RESTOCK_TEMPLATE,
-      channel: options?.channel || DEFAULT_RESTOCK_CHANNEL,
-      allowInStock: options?.allowInStock ?? false,
+      template: options.template || DEFAULT_RESTOCK_TEMPLATE,
+      channel: options.channel || DEFAULT_RESTOCK_CHANNEL,
+      allowInStock: options.allowInStock ?? false,
     };
   }
 

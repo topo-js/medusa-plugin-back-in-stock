@@ -1,6 +1,6 @@
 {
   "name": "@topo-js/medusa-plugin-back-in-stock",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Back-in-stock emails for Medusa 2: shoppers ask to be notified when a variant is restocked, and the plugin emails them through the Notification Module (Resend, SendGrid...) as soon as stock returns. Store routes, workflows with hooks and an admin page.",
   "license": "MIT",
   "author": "TOPO",

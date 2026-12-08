@@ -1,0 +1,45 @@
+{
+  "topojsBackInStock": {
+    "menu": "Avisos de stock",
+    "title": "Avisos de stock",
+    "subtitle": "Clientes que han pedido un email cuando una variante vuelva a tener stock.",
+    "search": "Buscar emails",
+    "empty": "Todavía no hay avisos de stock.",
+    "noResults": "Ningún aviso coincide con los filtros.",
+    "filteredByProduct": "Mostrando los avisos de un producto.",
+    "showAll": "Ver todos",
+    "columns": {
+      "email": "Email",
+      "product": "Producto",
+      "variant": "Variante",
+      "salesChannel": "Canal de venta",
+      "status": "Estado",
+      "createdAt": "Solicitado"
+    },
+    "status": {
+      "label": "Estado",
+      "pending": "En espera",
+      "notified": "Avisado el {{date}}",
+      "notifiedOption": "Avisado"
+    },
+    "customer": "Cliente",
+    "deletePrompt": {
+      "title": "¿Eliminar el aviso de {{email}}?",
+      "description": "No recibirá el email cuando la variante vuelva a tener stock.",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar"
+    },
+    "toast": {
+      "deleted": "Aviso eliminado",
+      "deleteFailed": "No se ha podido eliminar el aviso: {{message}}",
+      "loadFailed": "No se han podido cargar los avisos de stock: {{message}}"
+    },
+    "widget": {
+      "title": "Avisos de stock",
+      "empty": "Nadie está esperando este producto.",
+      "waiting_one": "{{count}} en espera",
+      "waiting_other": "{{count}} en espera",
+      "viewAll": "Ver todos"
+    }
+  }
+}

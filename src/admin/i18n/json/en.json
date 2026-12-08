@@ -1,0 +1,45 @@
+{
+  "topojsBackInStock": {
+    "menu": "Restock requests",
+    "title": "Restock requests",
+    "subtitle": "Shoppers who asked to be emailed when a variant is back in stock.",
+    "search": "Search emails",
+    "empty": "No restock requests yet.",
+    "noResults": "No requests match your filters.",
+    "filteredByProduct": "Showing one product's requests.",
+    "showAll": "Show all",
+    "columns": {
+      "email": "Email",
+      "product": "Product",
+      "variant": "Variant",
+      "salesChannel": "Sales channel",
+      "status": "Status",
+      "createdAt": "Requested"
+    },
+    "status": {
+      "label": "Status",
+      "pending": "Waiting",
+      "notified": "Emailed {{date}}",
+      "notifiedOption": "Emailed"
+    },
+    "customer": "Customer",
+    "deletePrompt": {
+      "title": "Delete the request of {{email}}?",
+      "description": "They won't be emailed when the variant is back in stock.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "toast": {
+      "deleted": "Request deleted",
+      "deleteFailed": "The request could not be deleted: {{message}}",
+      "loadFailed": "Restock requests could not be loaded: {{message}}"
+    },
+    "widget": {
+      "title": "Restock requests",
+      "empty": "Nobody is waiting for this product.",
+      "waiting_one": "{{count}} waiting",
+      "waiting_other": "{{count}} waiting",
+      "viewAll": "View all"
+    }
+  }
+}
